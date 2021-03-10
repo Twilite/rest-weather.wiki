@@ -1,2 +1,2 @@
-# Wiki 页面
-待补充
+# Home
+Use it as it is.
