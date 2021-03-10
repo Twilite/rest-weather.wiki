@@ -1,2 +1,2 @@
-# Home
-Use it as it is.
+# Synopsis
+This project is a REST client for fetching weather forecast.
